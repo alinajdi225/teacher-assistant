@@ -1,0 +1,12 @@
+Class: Grade 5 maths
+Topic: Adding and subtracting fractions with different denominators
+
+- Students already know what a fraction is and can add fractions with the SAME denominator.
+- New idea: you can't add 1/2 + 1/3 directly, you need a common denominator first.
+- Find the least common multiple (LCM) of the denominators -> that's the common denominator.
+- Make equivalent fractions: 1/2 = 3/6, 1/3 = 2/6, so 1/2 + 1/3 = 5/6.
+- Subtraction works the same way: 3/4 - 1/6 = 9/12 - 2/12 = 7/12.
+- Always simplify the answer at the end (e.g. 4/8 -> 1/2).
+- Mixed numbers maybe at the end if there's time.
+- Want to use pizza / chocolate bar pictures.
+- Many kids last year added the denominators (1/2 + 1/3 = 2/5) - need to tackle this!

@@ -1,0 +1,10 @@
+Music class, beginners (age 10-12), we have a keyboard and a few xylophones
+Topic: The major scale
+
+- A major scale has 8 notes, starting and ending on the same note (C D E F G A B C).
+- The pattern of steps: Whole Whole Half Whole Whole Whole Half (W W H W W W H).
+- Half steps in C major are between E-F and B-C (no black key in between).
+- Solfège: do re mi fa sol la ti do.
+- Try building G major with the pattern -> needs F#.
+- Sing the scale up and down; play "Twinkle Twinkle" to show it uses the scale.
+- Major sounds "happy/bright" - maybe compare with a minor scale at the end just by ear.
